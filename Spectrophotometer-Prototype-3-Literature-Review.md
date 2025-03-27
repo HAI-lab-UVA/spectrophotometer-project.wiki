@@ -9,6 +9,13 @@
 
 * Limit of Detection was used as a viable metric in this study to evaluate the limits of this design
 
+## [Recent Developments in Smartphone Spectrometer Sample Analysis](https://ieeexplore.ieee.org/abstract/document/9415173)
+![image](https://github.com/user-attachments/assets/25680563-dc7c-4adc-acaa-164fa437309c)
+
+* From my searches, it seems most spectrophotometer/spectrometer designs that use a smartphone's flash commonly use optical fiber bundles to remove stray illumination from the flash and allow more design flexiblity
+
+* The most effective way to potentially make a spectrophotometer device that uses smartphone flash may be to use fiber optic cables to allow a flow of light into specific parts of a design no matter the exact dimensions or placement of the smartphones flashlight or camera, but I believe this goes against our main goal with a new prototype of being slightly more accessible
+
 ## [A Low-Cost Dual-Beam Smartphone Visible Spectrometer](https://pubs.acs.org/doi/10.1021/acs.jchemed.2c00642)
 <img width="439" alt="Screenshot 2025-03-26 at 3 55 45 PM" src="https://github.com/user-attachments/assets/a9f0be5d-cd82-4963-a81a-0ac5dc84b3d3" />
 
