@@ -31,7 +31,7 @@
 - Make the device adjustable for different phones.
 
 ### Literature Review
-[[More details|Spectrophotometer-Prototype-3-Literature-Review]]
+* [[More details|Spectrophotometer-Prototype-3-Literature-Review]]
 
 
 ### Methodology
