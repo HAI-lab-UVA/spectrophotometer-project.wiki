@@ -54,5 +54,7 @@
 
 - Additional Signal Processing Notes
 > It would be good to consider subtracting dark background signals from analysis
+
 > It would be good to evaluate the exact benefit of implementing moving averages to the signal processing pipeline for analysis
+
 > Using Monochrome images during analysis may be worth looking into for bonuses in resolution 
